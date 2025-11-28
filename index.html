@@ -1,0 +1,2002 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognitive Psychology: Unit I Detailed Study</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Open Sans', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        academic: {
+                            50: '#f4f7fb',
+                            100: '#e3eaf5',
+                            500: '#3b82f6',
+                            700: '#1e40af',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Styles for Diagrams */
+        .diagram-box {
+            @apply border-2 border-academic-700 bg-white p-4 rounded-lg text-center font-bold shadow-md relative;
+        }
+        .diagram-arrow-down::after {
+            content: '↓';
+            display: block;
+            text-align: center;
+            font-size: 24px;
+            color: #1e40af;
+            margin: 10px 0;
+        }
+        .diagram-arrow-right::after {
+            content: '→';
+            position: absolute;
+            right: -25px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 24px;
+            color: #1e40af;
+        }
+        @media (max-width: 768px) {
+            .diagram-arrow-right::after {
+                content: '↓';
+                position: static;
+                display: block;
+                margin: 10px auto;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-academic-50 text-gray-800 font-sans leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="bg-academic-900 text-white sticky top-0 z-50 shadow-lg border-b-4 border-academic-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-brain text-2xl text-academic-500"></i>
+                    <span class="font-serif font-bold text-xl tracking-wide">Cognitive<span class="text-academic-500">Psych</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#definition" class="hover:text-academic-500 px-3 py-2 rounded-md font-medium transition">Definition</a>
+                        <a href="#history" class="hover:text-academic-500 px-3 py-2 rounded-md font-medium transition">History</a>
+                        <a href="#mind-brain" class="hover:text-academic-500 px-3 py-2 rounded-md font-medium transition">Mind-Brain</a>
+                        <a href="#attention" class="hover:text-academic-500 px-3 py-2 rounded-md font-medium transition">Attention</a>
+                        <a href="#quiz" class="bg-academic-500 hover:bg-academic-700 px-4 py-2 rounded-md font-medium transition shadow text-white">Quiz</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-white py-20 border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-academic-900 mb-6">Unit I: Introduction to Cognitive Psychology</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                A comprehensive study of the mind: from the "Black Box" of behaviorism to the information processing models of the Cognitive Revolution.
+            </p>
+            [Image of abstract human brain technology]
+        </div>
+    </header>
+
+    <!-- 1. Meaning & Definition -->
+    <section id="definition" class="py-16 max-w-5xl mx-auto px-6">
+        <div class="flex items-center mb-8">
+            <div class="bg-academic-500 w-2 h-10 mr-4"></div>
+            <h2 class="text-3xl font-serif font-bold text-academic-900">1. Meaning & Definition of Cognitive Psychology</h2>
+        </div>
+        
+        <!-- Etymology -->
+        <div class="bg-gradient-to-r from-academic-50 to-blue-50 p-6 rounded-xl shadow-sm mb-8 border border-academic-200">
+            <h3 class="text-xl font-bold mb-3 text-academic-900"><i class="fas fa-book mr-2"></i>Etymology & Origin</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <p class="text-gray-700 mb-2"><strong>Latin Root:</strong> <em>'Cognoscere'</em></p>
+                    <p class="text-sm text-gray-600">Meaning: "to know," "to recognize," or "to become acquainted with"</p>
+                </div>
+                <div>
+                    <p class="text-gray-700 mb-2"><strong>Related Terms:</strong></p>
+                    <ul class="text-sm text-gray-600 list-disc pl-5">
+                        <li><em>Cognition</em> - The mental action of knowing</li>
+                        <li><em>Cognitive</em> - Related to mental processes</li>
+                        <li><em>Metacognition</em> - Thinking about thinking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Definition -->
+        <div class="bg-white p-8 rounded-xl shadow-sm border-l-4 border-academic-700 mb-8">
+            <h3 class="text-2xl font-bold mb-4 text-academic-900">What is Cognitive Psychology?</h3>
+            <p class="text-lg mb-4 leading-relaxed">
+                <strong>Cognitive Psychology</strong> is the scientific study of the mind and its processes, including how people perceive, learn, remember, think, speak, and solve problems. It focuses on internal mental processes rather than observable behavior alone.
+            </p>
+            
+            <div class="bg-academic-50 p-6 rounded-lg mt-6">
+                <h4 class="font-bold text-lg mb-3 text-academic-900">Key Definitions from Scholars:</h4>
+                
+                <blockquote class="mb-6 p-4 bg-white rounded-lg shadow-sm border-l-4 border-academic-500">
+                    <p class="italic text-gray-700 mb-2">"Cognitive psychology refers to all processes by which the sensory input is transformed, reduced, elaborated, stored, recovered, and used."</p>
+                    <footer class="text-sm font-bold text-academic-700">— Ulric Neisser (1967), "Father of Cognitive Psychology"</footer>
+                </blockquote>
+
+                <blockquote class="mb-6 p-4 bg-white rounded-lg shadow-sm border-l-4 border-green-500">
+                    <p class="italic text-gray-700 mb-2">"Cognitive psychology is concerned with the internal processes involved in making sense of the environment and deciding what action might be appropriate."</p>
+                    <footer class="text-sm font-bold text-green-700">— Eysenck & Keane (2000)</footer>
+                </blockquote>
+
+                <blockquote class="mb-6 p-4 bg-white rounded-lg shadow-sm border-l-4 border-blue-500">
+                    <p class="italic text-gray-700 mb-2">"The study of how people perceive, learn, remember, and think about information."</p>
+                    <footer class="text-sm font-bold text-blue-700">— Sternberg & Sternberg (2012)</footer>
+                </blockquote>
+
+                <blockquote class="p-4 bg-white rounded-lg shadow-sm border-l-4 border-purple-500">
+                    <p class="italic text-gray-700 mb-2">"Cognitive psychology deals with the higher mental processes such as thinking, memory, reasoning, problem solving, judging, decision making, and language processing."</p>
+                    <footer class="text-sm font-bold text-purple-700">— Solso (1998)</footer>
+                </blockquote>
+            </div>
+        </div>
+
+        <!-- Core Components -->
+        <div class="bg-white p-8 rounded-xl shadow-md mb-8">
+            <h3 class="text-xl font-bold mb-6 text-academic-900">Core Components of Cognitive Psychology</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-blue-50 p-5 rounded-lg border-l-4 border-blue-500">
+                    <h4 class="font-bold text-blue-900 mb-2"><i class="fas fa-eye mr-2"></i>Perception</h4>
+                    <p class="text-sm text-gray-700">How we interpret sensory information from the environment</p>
+                </div>
+                <div class="bg-green-50 p-5 rounded-lg border-l-4 border-green-500">
+                    <h4 class="font-bold text-green-900 mb-2"><i class="fas fa-crosshairs mr-2"></i>Attention</h4>
+                    <p class="text-sm text-gray-700">Selective focus on specific stimuli while filtering out others</p>
+                </div>
+                <div class="bg-purple-50 p-5 rounded-lg border-l-4 border-purple-500">
+                    <h4 class="font-bold text-purple-900 mb-2"><i class="fas fa-memory mr-2"></i>Memory</h4>
+                    <p class="text-sm text-gray-700">Encoding, storage, and retrieval of information</p>
+                </div>
+                <div class="bg-yellow-50 p-5 rounded-lg border-l-4 border-yellow-500">
+                    <h4 class="font-bold text-yellow-900 mb-2"><i class="fas fa-comments mr-2"></i>Language</h4>
+                    <p class="text-sm text-gray-700">Understanding, producing, and acquiring language</p>
+                </div>
+                <div class="bg-red-50 p-5 rounded-lg border-l-4 border-red-500">
+                    <h4 class="font-bold text-red-900 mb-2"><i class="fas fa-lightbulb mr-2"></i>Problem Solving</h4>
+                    <p class="text-sm text-gray-700">Finding solutions to novel or complex situations</p>
+                </div>
+                <div class="bg-indigo-50 p-5 rounded-lg border-l-4 border-indigo-500">
+                    <h4 class="font-bold text-indigo-900 mb-2"><i class="fas fa-brain mr-2"></i>Decision Making</h4>
+                    <p class="text-sm text-gray-700">Choosing between alternatives based on reasoning</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Core Assumptions -->
+        <h3 class="text-2xl font-bold mb-6 text-academic-900">Fundamental Assumptions of Cognitive Psychology</h3>
+        <div class="grid md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition border-t-4 border-academic-500">
+                <div class="text-academic-500 text-3xl mb-3"><i class="fas fa-microscope"></i></div>
+                <h4 class="font-bold text-lg mb-3">1. Scientific Study is Possible</h4>
+                <p class="text-sm text-gray-600 mb-3">Mental processes, though not directly observable, can be studied scientifically through:</p>
+                <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                    <li><strong>Mental Chronometry:</strong> Measuring reaction time</li>
+                    <li><strong>Accuracy measures:</strong> Error rates and patterns</li>
+                    <li><strong>Brain imaging:</strong> fMRI, PET, EEG</li>
+                    <li><strong>Experimental paradigms:</strong> Controlled manipulation of variables</li>
+                </ul>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition border-t-4 border-green-500">
+                <div class="text-green-500 text-3xl mb-3"><i class="fas fa-brain"></i></div>
+                <h4 class="font-bold text-lg mb-3">2. Mental Processes Exist</h4>
+                <p class="text-sm text-gray-600 mb-3">Contrary to radical behaviorism, internal mental states are real and crucial:</p>
+                <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                    <li>Beliefs, desires, and intentions matter</li>
+                    <li>Memory representations exist</li>
+                    <li>Mental operations can be modeled</li>
+                    <li>Consciousness is a valid topic of study</li>
+                </ul>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition border-t-4 border-purple-500">
+                <div class="text-purple-500 text-3xl mb-3"><i class="fas fa-cogs"></i></div>
+                <h4 class="font-bold text-lg mb-3">3. Active Processing</h4>
+                <p class="text-sm text-gray-600 mb-3">Humans actively construct understanding:</p>
+                <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                    <li>We don't passively receive information</li>
+                    <li>We select, interpret, and organize stimuli</li>
+                    <li>Top-down processing uses prior knowledge</li>
+                    <li>We create mental models and schemas</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Information Processing Approach -->
+        <div class="bg-gradient-to-r from-academic-900 to-blue-900 text-white p-8 rounded-xl shadow-lg mb-8">
+            <h3 class="text-2xl font-bold mb-4"><i class="fas fa-microchip mr-2"></i>The Information Processing Approach</h3>
+            <p class="mb-4 text-academic-100">Cognitive psychology adopts the metaphor that the mind works like a computer, processing information through distinct stages:</p>
+            
+            <div class="grid md:grid-cols-4 gap-4 mt-6">
+                <div class="bg-white bg-opacity-10 p-4 rounded-lg backdrop-blur">
+                    <div class="text-2xl mb-2">📥</div>
+                    <h4 class="font-bold mb-2">INPUT</h4>
+                    <p class="text-sm text-academic-100">Environmental stimuli received through senses</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-4 rounded-lg backdrop-blur">
+                    <div class="text-2xl mb-2">🔄</div>
+                    <h4 class="font-bold mb-2">ENCODING</h4>
+                    <p class="text-sm text-academic-100">Converting stimuli into mental representations</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-4 rounded-lg backdrop-blur">
+                    <div class="text-2xl mb-2">⚙️</div>
+                    <h4 class="font-bold mb-2">PROCESSING</h4>
+                    <p class="text-sm text-academic-100">Manipulation, storage, and retrieval</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-4 rounded-lg backdrop-blur">
+                    <div class="text-2xl mb-2">📤</div>
+                    <h4 class="font-bold mb-2">OUTPUT</h4>
+                    <p class="text-sm text-academic-100">Response or behavior</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Distinction from Other Approaches -->
+        <div class="bg-white p-8 rounded-xl shadow-md">
+            <h3 class="text-xl font-bold mb-6 text-academic-900">How Cognitive Psychology Differs from Other Approaches</h3>
+            <div class="space-y-4">
+                <div class="flex items-start space-x-4 p-4 bg-red-50 rounded-lg border-l-4 border-red-500">
+                    <div class="text-2xl">❌</div>
+                    <div>
+                        <h4 class="font-bold text-red-900 mb-1">vs. Behaviorism</h4>
+                        <p class="text-sm text-gray-700">Behaviorism ignores internal mental processes; cognitive psychology makes them central to understanding behavior.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-4 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                    <div class="text-2xl">🛋️</div>
+                    <div>
+                        <h4 class="font-bold text-yellow-900 mb-1">vs. Psychoanalysis</h4>
+                        <p class="text-sm text-gray-700">Psychoanalysis focuses on unconscious drives; cognitive psychology emphasizes conscious, rational processing.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-4 bg-green-50 rounded-lg border-l-4 border-green-500">
+                    <div class="text-2xl">🧬</div>
+                    <div>
+                        <h4 class="font-bold text-green-900 mb-1">vs. Biological Psychology</h4>
+                        <p class="text-sm text-gray-700">While biological psychology studies brain structures, cognitive psychology focuses on mental functions and processes.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                    <div class="text-2xl">🤝</div>
+                    <div>
+                        <h4 class="font-bold text-blue-900 mb-1">Integration with Cognitive Neuroscience</h4>
+                        <p class="text-sm text-gray-700">Modern cognitive psychology increasingly integrates with neuroscience, studying both mental processes AND their neural bases.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. History -->
+    <section id="history" class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex items-center mb-12">
+                <div class="bg-academic-500 w-2 h-10 mr-4"></div>
+                <h2 class="text-3xl font-serif font-bold text-academic-900">2. History & Development of Cognitive Psychology</h2>
+            </div>
+
+            <div class="bg-academic-50 p-6 rounded-xl mb-12 border-l-4 border-academic-500">
+                <h3 class="text-xl font-bold mb-3 text-academic-900">Overview</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    The history of cognitive psychology spans over a century, evolving from philosophical inquiry to rigorous scientific investigation. 
+                    It represents a pendulum swing: from the study of consciousness (pre-1920s), through the rejection of mental processes (Behaviorism, 1920s-1950s), 
+                    to the triumphant return of the mind as a legitimate subject of study (Cognitive Revolution, 1956 onwards).
+                </p>
+            </div>
+
+            <!-- Timeline -->
+            <div class="relative border-l-4 border-academic-100 ml-6 space-y-12">
+                
+                <!-- Phase 1: Early Roots -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-3 top-0 bg-academic-500 w-6 h-6 rounded-full border-4 border-white shadow-lg"></div>
+                    <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                        <h3 class="text-2xl font-bold text-academic-900 mb-2">Phase 1: Early Roots & Foundations</h3>
+                        <p class="text-sm text-academic-500 font-bold mb-4">Pre-1920s: The Study of Conscious Experience</p>
+                        
+                        <p class="text-gray-700 mb-6">Before psychology became an independent science, philosophers and early psychologists debated the nature of the mind through introspection and systematic observation.</p>
+
+                        <!-- Wilhelm Wundt -->
+                        <div class="bg-white p-5 rounded-lg mb-4 shadow-sm border-l-4 border-blue-500">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-3xl">🧪</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg text-blue-900 mb-2">Wilhelm Wundt (1832-1920) - Structuralism</h4>
+                                    <p class="text-sm text-gray-700 mb-3"><strong>1879:</strong> Established the first psychology laboratory in Leipzig, Germany - marking psychology's birth as an experimental science.</p>
+                                    <div class="bg-blue-50 p-3 rounded">
+                                        <p class="text-sm mb-2"><strong>Method: Introspection</strong></p>
+                                        <p class="text-sm text-gray-600">Trained observers reported their conscious experiences in response to controlled stimuli. Goal: Break consciousness into its "structural" elements (sensations, feelings, images).</p>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mt-3"><strong>Limitation:</strong> Introspection was subjective and unreliable - different observers reported different experiences for the same stimulus.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- William James -->
+                        <div class="bg-white p-5 rounded-lg mb-4 shadow-sm border-l-4 border-green-500">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-3xl">🌊</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg text-green-900 mb-2">William James (1842-1910) - Functionalism</h4>
+                                    <p class="text-sm text-gray-700 mb-3"><strong>1890:</strong> Published "Principles of Psychology," a foundational two-volume work.</p>
+                                    <div class="bg-green-50 p-3 rounded mb-3">
+                                        <p class="text-sm mb-2"><strong>Focus: The PURPOSE of Mental Processes</strong></p>
+                                        <p class="text-sm text-gray-600">Rather than structure, James asked: "What is consciousness FOR?" He viewed the mind as a flowing "stream of consciousness" that helps organisms adapt to their environment.</p>
+                                    </div>
+                                    <blockquote class="italic text-sm text-gray-600 border-l-2 border-green-400 pl-3">
+                                        "Everyone knows what attention is. It is the taking possession by the mind, in clear and vivid form, of one out of what seem several simultaneously possible objects or trains of thought."
+                                    </blockquote>
+                                    <p class="text-sm text-gray-700 mt-3"><strong>Legacy:</strong> Influenced the development of educational and applied psychology.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hermann Ebbinghaus -->
+                        <div class="bg-white p-5 rounded-lg mb-4 shadow-sm border-l-4 border-purple-500">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-3xl">📊</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg text-purple-900 mb-2">Hermann Ebbinghaus (1850-1909) - Memory Research</h4>
+                                    <p class="text-sm text-gray-700 mb-3"><strong>1885:</strong> Published "Memory: A Contribution to Experimental Psychology"</p>
+                                    <div class="bg-purple-50 p-3 rounded mb-3">
+                                        <p class="text-sm mb-2"><strong>Revolutionary Contribution:</strong> Proved that higher mental processes like memory could be studied quantitatively.</p>
+                                        <p class="text-sm text-gray-600 mb-2">Used himself as a subject, memorizing nonsense syllables (e.g., "ZAJ," "BEK") to avoid the influence of prior knowledge.</p>
+                                        <p class="text-sm text-gray-700"><strong>Key Discovery: The Forgetting Curve</strong> - Memory decays rapidly at first, then levels off.</p>
+                                    </div>
+                                    <p class="text-sm text-gray-700"><strong>Other Findings:</strong> Spacing effect, serial position effect, overlearning benefits.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Other Contributors -->
+                        <div class="bg-white p-5 rounded-lg shadow-sm border-l-4 border-yellow-500">
+                            <h4 class="font-bold text-lg text-yellow-900 mb-3">Other Important Figures</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li><strong>Edward Titchener:</strong> Wundt's student who brought structuralism to America</li>
+                                <li><strong>Francis Galton:</strong> Pioneer in individual differences and mental imagery studies</li>
+                                <li><strong>Oswald Külpe:</strong> Würzburg School - studied imageless thought, showing thinking can occur without conscious images</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 2: Behaviorism -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-3 top-0 bg-gray-500 w-6 h-6 rounded-full border-4 border-white shadow-lg"></div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-300">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Phase 2: The "Dark Ages" of Cognitive Psychology</h3>
+                        <p class="text-sm text-gray-500 font-bold mb-4">1920s-1950s: Behaviorism Dominates</p>
+                        
+                        <div class="bg-red-50 border-l-4 border-red-500 p-4 mb-6">
+                            <p class="text-gray-700 font-bold mb-2">⚠️ The Rejection of the Mind</p>
+                            <p class="text-sm text-gray-600">For nearly 40 years, the study of mental processes was considered unscientific. Psychologists focused exclusively on observable behavior.</p>
+                        </div>
+
+                        <!-- John B. Watson -->
+                        <div class="bg-white p-5 rounded-lg mb-4 shadow-sm">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-3xl">🔬</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg text-gray-900 mb-2">John B. Watson (1878-1958) - The Founder of Behaviorism</h4>
+                                    <p class="text-sm text-gray-700 mb-3"><strong>1913:</strong> Published "Psychology as the Behaviorist Views It" - the "Behaviorist Manifesto"</p>
+                                    <div class="bg-gray-100 p-3 rounded mb-3">
+                                        <p class="text-sm font-bold mb-2">Core Arguments:</p>
+                                        <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
+                                            <li>Psychology should be the science of <strong>observable behavior</strong>, not consciousness</li>
+                                            <li>Introspection is unreliable and unscientific</li>
+                                            <li>Mental states are in a "black box" - unknowable and unnecessary</li>
+                                            <li>All behavior can be explained by <strong>Stimulus-Response (S-R)</strong> associations</li>
+                                        </ul>
+                                    </div>
+                                    <blockquote class="italic text-sm text-gray-600 border-l-2 border-gray-400 pl-3 mb-3">
+                                        "Give me a dozen healthy infants... and I'll guarantee to take any one at random and train him to become any type of specialist I might select."
+                                    </blockquote>
+                                    <p class="text-sm text-gray-700"><strong>Famous Study:</strong> Little Albert experiment (1920) - conditioning fear of a white rat in an infant.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- B.F. Skinner -->
+                        <div class="bg-white p-5 rounded-lg mb-4 shadow-sm">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-3xl">📦</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg text-gray-900 mb-2">B.F. Skinner (1904-1990) - Radical Behaviorism</h4>
+                                    <p class="text-sm text-gray-700 mb-3">Took behaviorism further by focusing on <strong>operant conditioning</strong> and reinforcement.</p>
+                                    <div class="bg-gray-100 p-3 rounded mb-3">
+                                        <p class="text-sm mb-2"><strong>Key Principles:</strong></p>
+                                        <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
+                                            <li><strong>Reinforcement</strong> increases behavior; <strong>punishment</strong> decreases it</li>
+                                            <li>Complex behaviors are chains of simple S-R associations</li>
+                                            <li>Mental states are "explanatory fictions" - they don't add to our understanding</li>
+                                            <li>Language is learned through reinforcement (challenged later by Chomsky)</li>
+                                        </ul>
+                                    </div>
+                                    <p class="text-sm text-gray-700"><strong>Influence:</strong> Dominated American psychology from 1930s-1960s. Applied to education, therapy, animal training.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Why Behaviorism Failed -->
+                        <div class="bg-yellow-50 border border-yellow-300 p-5 rounded-lg">
+                            <h4 class="font-bold text-yellow-900 mb-3">🚫 Why Behaviorism Ultimately Failed</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li><strong>1. Too Simplistic:</strong> Human behavior is far more complex than S-R chains. Memory, planning, and expectations matter.</li>
+                                <li><strong>2. Language Problem:</strong> Chomsky showed that language acquisition cannot be explained by reinforcement alone.</li>
+                                <li><strong>3. Cognitive Phenomena:</strong> Could not explain attention, problem-solving, mental imagery, or decision-making.</li>
+                                <li><strong>4. Ignoring the Obvious:</strong> Refusing to study mental processes left huge gaps in understanding human psychology.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 3: Cognitive Revolution -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-3 top-0 bg-green-500 w-6 h-6 rounded-full border-4 border-white shadow-lg"></div>
+                    <div class="bg-green-50 p-6 rounded-lg border border-green-200">
+                        <h3 class="text-2xl font-bold text-academic-900 mb-2">Phase 3: The Cognitive Revolution</h3>
+                        <p class="text-sm text-green-600 font-bold mb-4">1956 onwards: The Return of the Mind</p>
+                        
+                        <div class="bg-white p-5 rounded-lg mb-6 shadow-sm border-l-4 border-green-500">
+                            <h4 class="font-bold text-lg text-green-900 mb-3">🔥 Three Major Catalysts for Change</h4>
+                            
+                            <!-- Catalyst 1 -->
+                            <div class="mb-6 pb-6 border-b border-gray-200">
+                                <div class="flex items-start space-x-3">
+                                    <div class="text-2xl">⚔️</div>
+                                    <div class="flex-1">
+                                        <h5 class="font-bold text-gray-900 mb-2">1. World War II & Human Factors Engineering (1940s)</h5>
+                                        <p class="text-sm text-gray-700 mb-3">The war created practical problems that behaviorism couldn't solve:</p>
+                                        <ul class="text-sm text-gray-700 list-disc pl-5 space-y-2">
+                                            <li><strong>Radar Operators:</strong> Needed to maintain vigilance for hours. Performance declined after 30 minutes - behaviorism couldn't explain <em>sustained attention</em> fatigue.</li>
+                                            <li><strong>Pilot Errors:</strong> Confusion between similar-looking controls led to crashes. Required understanding of <em>perception</em> and <em>attention</em>.</li>
+                                            <li><strong>Code Breaking:</strong> Required complex problem-solving and memory - pure S-R couldn't explain strategic thinking.</li>
+                                        </ul>
+                                        <p class="text-sm text-gray-700 mt-3"><strong>Result:</strong> Psychologists realized they needed to study internal mental processes to solve real-world problems.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Catalyst 2 -->
+                            <div class="mb-6 pb-6 border-b border-gray-200">
+                                <div class="flex items-start space-x-3">
+                                    <div class="text-2xl">💬</div>
+                                    <div class="flex-1">
+                                        <h5 class="font-bold text-gray-900 mb-2">2. The Chomsky-Skinner Debate (1959) - Linguistics</h5>
+                                        <p class="text-sm text-gray-700 mb-3"><strong>Noam Chomsky's devastating review of Skinner's "Verbal Behavior":</strong></p>
+                                        <div class="bg-red-50 p-4 rounded mb-3">
+                                            <p class="text-sm font-bold text-red-900 mb-2">Skinner's Claim:</p>
+                                            <p class="text-sm text-gray-700">Language is learned through reinforcement and imitation. Children are "shaped" to speak correctly.</p>
+                                        </div>
+                                        <div class="bg-green-100 p-4 rounded mb-3">
+                                            <p class="text-sm font-bold text-green-900 mb-2">Chomsky's Counter-Arguments:</p>
+                                            <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
+                                                <li><strong>Creativity:</strong> Children produce sentences they've never heard before</li>
+                                                <li><strong>Speed:</strong> Language acquisition is too rapid to be explained by trial-and-error</li>
+                                                <li><strong>Universal Grammar:</strong> All languages share deep structural similarities</li>
+                                                <li><strong>Critical Period:</strong> Language learning has a biological window (childhood)</li>
+                                                <li><strong>Poverty of Stimulus:</strong> Children learn complex grammar from limited, imperfect input</li>
+                                            </ul>
+                                        </div>
+                                        <p class="text-sm text-gray-700"><strong>Conclusion:</strong> Chomsky proposed an innate <strong>Language Acquisition Device (LAD)</strong> - a mental structure dedicated to language learning. This required accepting internal mental representations.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Catalyst 3 -->
+                            <div>
+                                <div class="flex items-start space-x-3">
+                                    <div class="text-2xl">💻</div>
+                                    <div class="flex-1">
+                                        <h5 class="font-bold text-gray-900 mb-2">3. The Computer Metaphor (1950s)</h5>
+                                        <p class="text-sm text-gray-700 mb-3">The development of digital computers provided a powerful analogy for understanding the mind:</p>
+                                        <div class="bg-blue-50 p-4 rounded mb-3">
+                                            <div class="grid md:grid-cols-2 gap-4 text-sm">
+                                                <div>
+                                                    <p class="font-bold text-blue-900 mb-2">Computer:</p>
+                                                    <ul class="text-gray-700 space-y-1">
+                                                        <li>• Input (keyboard, sensors)</li>
+                                                        <li>• Processing (CPU)</li>
+                                                        <li>• Storage (RAM, hard drive)</li>
+                                                        <li>• Output (screen, printer)</li>
+                                                        <li>• Programs (software)</li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <p class="font-bold text-blue-900 mb-2">Mind:</p>
+                                                    <ul class="text-gray-700 space-y-1">
+                                                        <li>• Input (sensory organs)</li>
+                                                        <li>• Processing (thinking)</li>
+                                                        <li>• Storage (memory)</li>
+                                                        <li>• Output (behavior)</li>
+                                                        <li>• Programs (mental processes)</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <p class="text-sm text-gray-700"><strong>Impact:</strong> Made it respectable to talk about internal representations, algorithms, and information processing.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- The 1956 Symposium -->
+                        <div class="bg-gradient-to-r from-green-600 to-blue-600 text-white p-6 rounded-lg shadow-lg mb-6">
+                            <h4 class="font-bold text-xl mb-3">🎂 September 11, 1956: The "Birthday" of Cognitive Science</h4>
+                            <p class="text-sm mb-4 text-green-50">Symposium on Information Theory at MIT - Multiple revolutionary papers presented in one day:</p>
+                            <div class="grid md:grid-cols-2 gap-4 text-sm">
+                                <div class="bg-white bg-opacity-20 p-3 rounded">
+                                    <p class="font-bold mb-1">George Miller:</p>
+                                    <p class="text-green-50">"The Magical Number Seven, Plus or Minus Two" - Working memory capacity limits</p>
+                                </div>
+                                <div class="bg-white bg-opacity-20 p-3 rounded">
+                                    <p class="font-bold mb-1">Noam Chomsky:</p>
+                                    <p class="text-green-50">Presented transformational grammar theory</p>
+                                </div>
+                                <div class="bg-white bg-opacity-20 p-3 rounded">
+                                    <p class="font-bold mb-1">Allen Newell & Herbert Simon:</p>
+                                    <p class="text-green-50">"Logic Theorist" - First AI program that proved mathematical theorems</p>
+                                </div>
+                                <div class="bg-white bg-opacity-20 p-3 rounded">
+                                    <p class="font-bold mb-1">Result:</p>
+                                    <p class="text-green-50">Birth of cognitive science as an interdisciplinary field</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Key Milestones -->
+                        <div class="bg-white p-5 rounded-lg shadow-sm">
+                            <h4 class="font-bold text-lg text-gray-900 mb-4">📅 Key Milestones in Cognitive Psychology</h4>
+                            <div class="space-y-3 text-sm">
+                                <div class="flex items-start space-x-3 pb-3 border-b border-gray-200">
+                                    <span class="font-bold text-academic-700 min-w-[60px]">1956</span>
+                                    <p class="text-gray-700">MIT Symposium - Birth of cognitive science; Miller's "Magical Number Seven"</p>
+                                </div>
+                                <div class="flex items-start space-x-3 pb-3 border-b border-gray-200">
+                                    <span class="font-bold text-academic-700 min-w-[60px]">1960</span>
+                                    <p class="text-gray-700">Bruner & Miller establish Center for Cognitive Studies at Harvard</p>
+                                </div>
+                                <div class="flex items-start space-x-3 pb-3 border-b border-gray-200">
+                                    <span class="font-bold text-academic-700 min-w-[60px]">1967</span>
+                                    <p class="text-gray-700"><strong>Ulric Neisser</strong> publishes first textbook titled "Cognitive Psychology"</p>
+                                </div>
+                                <div class="flex items-start space-x-3 pb-3 border-b border-gray-200">
+                                    <span class="font-bold text-academic-700 min-w-[60px]">1968</span>
+                                    <p class="text-gray-700">Atkinson & Shiffrin propose the Multi-Store Model of Memory</p>
+                                </div>
+                                <div class="flex items-start space-x-3 pb-3 border-b border-gray-200">
+                                    <span class="font-bold text-academic-700 min-w-[60px]">1972</span>
+                                    <p class="text-gray-700">Craik & Lockhart introduce Levels of Processing theory</p>
+                                </div>
+                                <div class="flex items-start space-x-3 pb-3 border-b border-gray-200">
+                                    <span class="font-bold text-academic-700 min-w-[60px]">1980s</span>
+                                    <p class="text-gray-700">Rise of <strong>Cognitive Neuroscience</strong> - combining cognitive psychology with brain imaging (PET, fMRI)</p>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <span class="font-bold text-academic-700 min-w-[60px]">1990s+</span>
+                                    <p class="text-gray-700">Integration with neuroscience, AI, and computational modeling. "Decade of the Brain"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 4: Modern Era -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-3 top-0 bg-purple-500 w-6 h-6 rounded-full border-4 border-white shadow-lg"></div>
+                    <div class="bg-purple-50 p-6 rounded-lg border border-purple-200">
+                        <h3 class="text-2xl font-bold text-purple-900 mb-2">Phase 4: Contemporary Cognitive Psychology</h3>
+                        <p class="text-sm text-purple-600 font-bold mb-4">1990s-Present: Integration & Expansion</p>
+                        
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-purple-900 mb-2">🧠 Cognitive Neuroscience</h4>
+                                <p class="text-sm text-gray-700">Combining cognitive theories with brain imaging (fMRI, EEG, MEG) to understand neural mechanisms</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-purple-900 mb-2">🤖 Artificial Intelligence</h4>
+                                <p class="text-sm text-gray-700">Using AI to model cognitive processes and test theories computationally</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-purple-900 mb-2">🔬 Embodied Cognition</h4>
+                                <p class="text-sm text-gray-700">Recognition that cognition is shaped by the body and physical environment</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-purple-900 mb-2">🌍 Cross-Cultural Studies</h4>
+                                <p class="text-sm text-gray-700">Exploring how culture influences cognitive processes and development</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Mind, Brain, Behavior -->
+    <section id="mind-brain" class="py-16 bg-academic-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex items-center mb-8">
+                <div class="bg-academic-500 w-2 h-10 mr-4"></div>
+                <h2 class="text-3xl font-serif font-bold text-academic-900">3. Mind, Brain & Behavior</h2>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm mb-12 border-l-4 border-academic-500">
+                <h3 class="text-xl font-bold mb-3 text-academic-900">The Three Levels of Analysis</h3>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    Understanding human cognition requires integrating three interconnected levels: the <strong>Mind</strong> (mental processes and representations), 
+                    the <strong>Brain</strong> (neural mechanisms and structures), and <strong>Behavior</strong> (observable actions and responses). 
+                    Modern cognitive psychology bridges these levels through interdisciplinary approaches.
+                </p>
+                <div class="grid md:grid-cols-3 gap-4 mt-6">
+                    <div class="bg-blue-50 p-4 rounded-lg text-center border-2 border-blue-200">
+                        <div class="text-3xl mb-2">🧠</div>
+                        <h4 class="font-bold text-blue-900">MIND</h4>
+                        <p class="text-sm text-gray-600 mt-2">Mental processes, thoughts, representations</p>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-lg text-center border-2 border-red-200">
+                        <div class="text-3xl mb-2">🔬</div>
+                        <h4 class="font-bold text-red-900">BRAIN</h4>
+                        <p class="text-sm text-gray-600 mt-2">Neural circuits, neurotransmitters, anatomy</p>
+                    </div>
+                    <div class="bg-green-50 p-4 rounded-lg text-center border-2 border-green-200">
+                        <div class="text-3xl mb-2">👁️</div>
+                        <h4 class="font-bold text-green-900">BEHAVIOR</h4>
+                        <p class="text-sm text-gray-600 mt-2">Observable actions, responses, performance</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COGNITIVE SCIENCE -->
+            <div class="bg-white p-8 rounded-xl shadow-lg mb-12 border-t-4 border-academic-700">
+                <div class="flex items-center mb-6">
+                    <i class="fas fa-project-diagram text-3xl text-academic-700 mr-4"></i>
+                    <h3 class="text-2xl font-bold text-academic-900">Cognitive Science: The Interdisciplinary Approach</h3>
+                </div>
+                
+                <div class="bg-academic-50 p-6 rounded-lg mb-6">
+                    <h4 class="font-bold text-lg mb-3 text-academic-900">Definition</h4>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        <strong>Cognitive Science</strong> is an interdisciplinary field that studies intelligence and behavior from multiple perspectives, 
+                        integrating insights from psychology, neuroscience, linguistics, philosophy, artificial intelligence, and anthropology. 
+                        It seeks to understand the nature of human cognition by examining it through different lenses.
+                    </p>
+                    <blockquote class="italic text-gray-600 border-l-4 border-academic-500 pl-4 py-2 bg-white rounded-r">
+                        "Cognitive science is the interdisciplinary study of mind and intelligence, embracing philosophy, psychology, artificial intelligence, neuroscience, linguistics, and anthropology."
+                        <footer class="text-sm font-bold not-italic mt-2">— Paul Thagard (2005)</footer>
+                    </blockquote>
+                </div>
+
+                <!-- The Six Disciplines (Hexagon) -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-xl mb-6">
+                    <h4 class="font-bold text-lg mb-6 text-center text-academic-900">The Six Contributing Disciplines</h4>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        
+                        <div class="bg-white p-5 rounded-lg shadow-md hover:shadow-xl transition border-l-4 border-blue-500">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">🧠</div>
+                                <h5 class="font-bold text-blue-900">Psychology</h5>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2"><strong>Focus:</strong> Mental processes, behavior, experimental methods</p>
+                            <p class="text-sm text-gray-600"><strong>Contribution:</strong> Empirical data on attention, memory, perception, learning</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-lg shadow-md hover:shadow-xl transition border-l-4 border-red-500">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">🔬</div>
+                                <h5 class="font-bold text-red-900">Neuroscience</h5>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2"><strong>Focus:</strong> Brain structure, neural mechanisms, biological basis</p>
+                            <p class="text-sm text-gray-600"><strong>Contribution:</strong> Understanding the hardware that implements cognition</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-lg shadow-md hover:shadow-xl transition border-l-4 border-green-500">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">💬</div>
+                                <h5 class="font-bold text-green-900">Linguistics</h5>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2"><strong>Focus:</strong> Language structure, grammar, meaning, acquisition</p>
+                            <p class="text-sm text-gray-600"><strong>Contribution:</strong> Insights into symbolic processing and representation</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-lg shadow-md hover:shadow-xl transition border-l-4 border-purple-500">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">🤖</div>
+                                <h5 class="font-bold text-purple-900">Artificial Intelligence</h5>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2"><strong>Focus:</strong> Computational models, machine learning, algorithms</p>
+                            <p class="text-sm text-gray-600"><strong>Contribution:</strong> Testing cognitive theories through implementation</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-lg shadow-md hover:shadow-xl transition border-l-4 border-yellow-500">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">🤔</div>
+                                <h5 class="font-bold text-yellow-900">Philosophy</h5>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2"><strong>Focus:</strong> Nature of knowledge, consciousness, mind-body problem</p>
+                            <p class="text-sm text-gray-600"><strong>Contribution:</strong> Conceptual foundations and theoretical frameworks</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-lg shadow-md hover:shadow-xl transition border-l-4 border-indigo-500">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">🌍</div>
+                                <h5 class="font-bold text-indigo-900">Anthropology</h5>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2"><strong>Focus:</strong> Cultural influences, evolution, social cognition</p>
+                            <p class="text-sm text-gray-600"><strong>Contribution:</strong> Understanding cognition in cultural and evolutionary context</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Key Principles -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-500 p-6 rounded-lg">
+                    <h4 class="font-bold text-lg mb-4 text-yellow-900">Core Principles of Cognitive Science</h4>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="font-bold text-yellow-700 mr-3">1.</span>
+                            <span><strong>Representationalism:</strong> Cognition involves mental representations (symbols, images, concepts)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="font-bold text-yellow-700 mr-3">2.</span>
+                            <span><strong>Computation:</strong> Mental processes can be understood as computations over representations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="font-bold text-yellow-700 mr-3">3.</span>
+                            <span><strong>Multiple Realizability:</strong> The same cognitive function can be implemented in different physical systems (brains, computers)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="font-bold text-yellow-700 mr-3">4.</span>
+                            <span><strong>Levels of Analysis:</strong> Cognition can be studied at computational, algorithmic, and implementational levels (Marr's Tri-Level Hypothesis)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ARTIFICIAL INTELLIGENCE -->
+            <div class="bg-white p-8 rounded-xl shadow-lg mb-12 border-t-4 border-purple-700">
+                <div class="flex items-center mb-6">
+                    <i class="fas fa-robot text-3xl text-purple-700 mr-4"></i>
+                    <h3 class="text-2xl font-bold text-academic-900">Artificial Intelligence & Cognitive Psychology</h3>
+                </div>
+
+                <div class="bg-purple-50 p-6 rounded-lg mb-6">
+                    <h4 class="font-bold text-lg mb-3 text-purple-900">The Relationship Between AI and Cognition</h4>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        <strong>Artificial Intelligence (AI)</strong> and cognitive psychology have a symbiotic relationship: AI provides computational models to test 
+                        cognitive theories, while cognitive psychology offers insights into intelligent behavior that can inform AI design. This bidirectional influence 
+                        has shaped both fields since the 1950s.
+                    </p>
+                </div>
+
+                <!-- Two Approaches -->
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-blue-50 p-6 rounded-lg border-2 border-blue-300">
+                        <h4 class="font-bold text-blue-900 mb-3 text-lg">🧠 Cognitive Modeling (Strong AI)</h4>
+                        <p class="text-sm text-gray-700 mb-3"><strong>Goal:</strong> Build AI systems that think like humans - simulate actual cognitive processes</p>
+                        <div class="bg-white p-3 rounded text-sm space-y-2">
+                            <p><strong>Examples:</strong></p>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>ACT-R (Adaptive Control of Thought-Rational)</li>
+                                <li>SOAR (State, Operator And Result)</li>
+                                <li>Neural networks modeling brain architecture</li>
+                            </ul>
+                        </div>
+                        <p class="text-sm text-gray-600 mt-3"><strong>Value:</strong> Tests whether our theories are computationally sufficient</p>
+                    </div>
+
+                    <div class="bg-green-50 p-6 rounded-lg border-2 border-green-300">
+                        <h4 class="font-bold text-green-900 mb-3 text-lg">⚙️ Applied AI (Weak AI)</h4>
+                        <p class="text-sm text-gray-700 mb-3"><strong>Goal:</strong> Build systems that perform intelligent tasks, regardless of whether they mimic human cognition</p>
+                        <div class="bg-white p-3 rounded text-sm space-y-2">
+                            <p><strong>Examples:</strong></p>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>Deep learning for image recognition</li>
+                                <li>Natural language processing (ChatGPT, BERT)</li>
+                                <li>Game-playing AI (AlphaGo, Chess engines)</li>
+                            </ul>
+                        </div>
+                        <p class="text-sm text-gray-600 mt-3"><strong>Value:</strong> Solves practical problems; may inspire cognitive theories</p>
+                    </div>
+                </div>
+
+                <!-- Historical Contributions -->
+                <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h4 class="font-bold text-lg mb-4 text-purple-900">Key Historical Contributions</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4 pb-4 border-b border-gray-200">
+                            <div class="text-2xl">🏛️</div>
+                            <div>
+                                <h5 class="font-bold text-gray-900 mb-1">Turing Test (1950) - Alan Turing</h5>
+                                <p class="text-sm text-gray-700">Proposed operational definition of intelligence: if a machine can fool a human judge in conversation, it demonstrates intelligence</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 pb-4 border-b border-gray-200">
+                            <div class="text-2xl">🔢</div>
+                            <div>
+                                <h5 class="font-bold text-gray-900 mb-1">Logic Theorist (1956) - Newell & Simon</h5>
+                                <p class="text-sm text-gray-700">First AI program to prove mathematical theorems; introduced "Physical Symbol System Hypothesis"</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 pb-4 border-b border-gray-200">
+                            <div class="text-2xl">🎯</div>
+                            <div>
+                                <h5 class="font-bold text-gray-900 mb-1">General Problem Solver (1959) - Newell & Simon</h5>
+                                <p class="text-sm text-gray-700">Modeled human problem-solving using means-ends analysis; inspired research on heuristics</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="text-2xl">🧬</div>
+                            <div>
+                                <h5 class="font-bold text-gray-900 mb-1">Connectionism & Neural Networks (1980s+)</h5>
+                                <p class="text-sm text-gray-700">Brain-inspired parallel distributed processing models; led to modern deep learning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contributions to Cognitive Psychology -->
+                <div class="bg-gradient-to-r from-purple-100 to-blue-100 p-6 rounded-lg">
+                    <h4 class="font-bold text-lg mb-4 text-purple-900">How AI Has Advanced Cognitive Psychology</h4>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm">
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <p class="font-bold text-purple-800 mb-2">✓ Computational Sufficiency</p>
+                            <p class="text-gray-700">Forces theories to be precise enough to implement</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <p class="font-bold text-purple-800 mb-2">✓ Modeling Complex Processes</p>
+                            <p class="text-gray-700">Simulates attention, memory, learning over time</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <p class="font-bold text-purple-800 mb-2">✓ Testing Predictions</p>
+                            <p class="text-gray-700">Generate testable hypotheses about human performance</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <p class="font-bold text-purple-800 mb-2">✓ New Metaphors</p>
+                            <p class="text-gray-700">Parallel processing, networks, spreading activation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COGNITIVE NEUROSCIENCE -->
+            <div class="bg-white p-8 rounded-xl shadow-lg mb-12 border-t-4 border-red-700">
+                <div class="flex items-center mb-6">
+                    <i class="fas fa-brain text-3xl text-red-700 mr-4"></i>
+                    <h3 class="text-2xl font-bold text-academic-900">Cognitive Neuroscience</h3>
+                </div>
+
+                <div class="bg-red-50 p-6 rounded-lg mb-6 border-l-4 border-red-500">
+                    <h4 class="font-bold text-lg mb-3 text-red-900">Definition & Scope</h4>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        <strong>Cognitive Neuroscience</strong> is the scientific study of the biological processes and neural mechanisms underlying cognition. 
+                        It bridges the gap between brain (hardware) and mind (software), investigating how neural activity gives rise to mental processes like 
+                        perception, attention, memory, language, and consciousness.
+                    </p>
+                    <blockquote class="italic text-gray-600 border-l-4 border-red-400 pl-4 py-2 bg-white rounded-r">
+                        "Cognitive neuroscience seeks to discover the neural mechanisms responsible for the higher mental processes such as attention, memory, and consciousness."
+                        <footer class="text-sm font-bold not-italic mt-2">— Gazzaniga, Ivry & Mangun (2019)</footer>
+                    </blockquote>
+                </div>
+
+                <!-- Research Methods -->
+                <div class="mb-8">
+                    <h4 class="font-bold text-xl mb-6 text-academic-900">Brain Imaging & Recording Methods</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        
+                        <!-- fMRI -->
+                        <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-lg shadow-md border-2 border-blue-300">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">🧲</div>
+                                <h5 class="font-bold text-blue-900 text-lg">fMRI (Functional MRI)</h5>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div>
+                                    <p class="font-bold text-blue-800 mb-1">Measures:</p>
+                                    <p class="text-gray-700">Blood oxygen level (BOLD signal) - indicates neural activity</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-blue-800 mb-1">Strengths:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>High <strong>spatial resolution</strong> (1-3mm)</li>
+                                        <li>Shows WHERE in the brain activity occurs</li>
+                                        <li>Non-invasive, whole-brain imaging</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-blue-800 mb-1">Limitations:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>Poor temporal resolution (~2 seconds)</li>
+                                        <li>Expensive and loud</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- EEG -->
+                        <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-lg shadow-md border-2 border-green-300">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">⚡</div>
+                                <h5 class="font-bold text-green-900 text-lg">EEG (Electroencephalography)</h5>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div>
+                                    <p class="font-bold text-green-800 mb-1">Measures:</p>
+                                    <p class="text-gray-700">Electrical activity from scalp electrodes</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-green-800 mb-1">Strengths:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>Excellent <strong>temporal resolution</strong> (milliseconds)</li>
+                                        <li>Shows WHEN activity occurs</li>
+                                        <li>Portable and inexpensive</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-green-800 mb-1">Limitations:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>Poor spatial resolution</li>
+                                        <li>Difficult to localize deep brain structures</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PET -->
+                        <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-lg shadow-md border-2 border-purple-300">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">☢️</div>
+                                <h5 class="font-bold text-purple-900 text-lg">PET (Positron Emission Tomography)</h5>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div>
+                                    <p class="font-bold text-purple-800 mb-1">Measures:</p>
+                                    <p class="text-gray-700">Metabolic activity via radioactive tracer</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-purple-800 mb-1">Strengths:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>Can measure neurotransmitter activity</li>
+                                        <li>Good spatial resolution</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-purple-800 mb-1">Limitations:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>Invasive (injection required)</li>
+                                        <li>Poor temporal resolution</li>
+                                        <li>Expensive</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TMS -->
+                        <div class="bg-gradient-to-br from-yellow-50 to-yellow-100 p-6 rounded-lg shadow-md border-2 border-yellow-300">
+                            <div class="flex items-center mb-3">
+                                <div class="text-2xl mr-3">🧲</div>
+                                <h5 class="font-bold text-yellow-900 text-lg">TMS (Transcranial Magnetic Stimulation)</h5>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div>
+                                    <p class="font-bold text-yellow-800 mb-1">Function:</p>
+                                    <p class="text-gray-700">Temporarily disrupts brain activity in specific regions</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-yellow-800 mb-1">Strengths:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>Establishes <strong>causal relationships</strong></li>
+                                        <li>Creates "virtual lesions"</li>
+                                        <li>Non-invasive</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-yellow-800 mb-1">Limitations:</p>
+                                    <ul class="list-disc pl-5 text-gray-700">
+                                        <li>Limited to cortical regions</li>
+                                        <li>Cannot reach deep brain structures</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Brain Regions & Functions -->
+                <div class="bg-gradient-to-r from-red-50 to-orange-50 p-6 rounded-lg mb-6">
+                    <h4 class="font-bold text-xl mb-6 text-red-900">Key Brain Regions in Cognition</h4>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-500">
+                            <h5 class="font-bold text-red-900 mb-2">Prefrontal Cortex</h5>
+                            <p class="text-sm text-gray-700"><strong>Functions:</strong> Executive control, working memory, planning, decision-making, inhibition</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-blue-500">
+                            <h5 class="font-bold text-blue-900 mb-2">Hippocampus</h5>
+                            <p class="text-sm text-gray-700"><strong>Functions:</strong> Long-term memory formation, spatial navigation, episodic memory</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-green-500">
+                            <h5 class="font-bold text-green-900 mb-2">Amygdala</h5>
+                            <p class="text-sm text-gray-700"><strong>Functions:</strong> Emotional processing, fear conditioning, emotional memory</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-purple-500">
+                            <h5 class="font-bold text-purple-900 mb-2">Parietal Lobe</h5>
+                            <p class="text-sm text-gray-700"><strong>Functions:</strong> Spatial attention, sensory integration, mathematical processing</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-yellow-500">
+                            <h5 class="font-bold text-yellow-900 mb-2">Broca's & Wernicke's Areas</h5>
+                            <p class="text-sm text-gray-700"><strong>Functions:</strong> Language production (Broca's), language comprehension (Wernicke's)</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-indigo-500">
+                            <h5 class="font-bold text-indigo-900 mb-2">Occipital Lobe</h5>
+                            <p class="text-sm text-gray-700"><strong>Functions:</strong> Visual processing, object recognition, color perception</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Integration -->
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg">
+                    <h4 class="font-bold text-lg mb-3 text-blue-900">🔗 Integration of Mind and Brain</h4>
+                    <p class="text-gray-700 mb-4">
+                        Cognitive neuroscience demonstrates that mental processes are not abstract - they have concrete neural correlates. 
+                        This integration has revolutionized our understanding:
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li><strong>• Memory:</strong> Not a single system but multiple systems (hippocampus for explicit, cerebellum for procedural)</li>
+                        <li><strong>• Attention:</strong> Involves networks including parietal cortex (spatial) and prefrontal cortex (executive)</li>
+                        <li><strong>• Consciousness:</strong> Emerges from widespread cortical activity and thalamo-cortical loops</li>
+                        <li><strong>• Plasticity:</strong> Brain constantly reorganizes based on experience (neuroplasticity)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Computer Metaphor Diagram -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                <h3 class="text-center font-bold text-2xl mb-4 text-academic-900">The Information Processing Model</h3>
+                <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">
+                    The computer metaphor views the mind as an information processing system, with distinct stages from input to output. 
+                    This model dominated cognitive psychology since the 1960s.
+                </p>
+                
+                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-center">
+                    
+                    <div class="w-full md:w-1/5">
+                        <div class="diagram-box bg-blue-50 border-blue-500">INPUT</div>
+                        <p class="text-sm mt-2 text-gray-600 font-semibold">Sensory Organs</p>
+                        <p class="text-xs text-gray-500">(Like keyboard/camera)</p>
+                    </div>
+
+                    <div class="diagram-arrow-right hidden md:block relative w-10 h-full"></div>
+                    <div class="diagram-arrow-down md:hidden"></div>
+
+                    <div class="w-full md:w-1/5">
+                        <div class="diagram-box bg-green-50 border-green-500">ENCODING</div>
+                        <p class="text-sm mt-2 text-gray-600 font-semibold">Translation</p>
+                        <p class="text-xs text-gray-500">(To neural/digital code)</p>
+                    </div>
+
+                    <div class="diagram-arrow-right hidden md:block relative w-10 h-full"></div>
+                    <div class="diagram-arrow-down md:hidden"></div>
+
+                    <div class="w-full md:w-1/5">
+                        <div class="diagram-box bg-yellow-50 border-yellow-500">PROCESSING</div>
+                        <p class="text-sm mt-2 text-gray-600 font-semibold">Manipulation</p>
+                        <p class="text-xs text-gray-500">(CPU / Working Memory)</p>
+                    </div>
+
+                    <div class="diagram-arrow-right hidden md:block relative w-10 h-full"></div>
+                    <div class="diagram-arrow-down md:hidden"></div>
+
+                    <div class="w-full md:w-1/5">
+                        <div class="diagram-box bg-purple-50 border-purple-500">STORAGE</div>
+                        <p class="text-sm mt-2 text-gray-600 font-semibold">Long-term Memory</p>
+                        <p class="text-xs text-gray-500">(Hard drive / Database)</p>
+                    </div>
+
+                    <div class="diagram-arrow-right hidden md:block relative w-10 h-full"></div>
+                    <div class="diagram-arrow-down md:hidden"></div>
+
+                    <div class="w-full md:w-1/5">
+                        <div class="diagram-box bg-red-50 border-red-500">OUTPUT</div>
+                        <p class="text-sm mt-2 text-gray-600 font-semibold">Behavior/Response</p>
+                        <p class="text-xs text-gray-500">(Screen / Action)</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 bg-gray-50 p-4 rounded-lg">
+                    <p class="text-sm text-gray-700 text-center">
+                        <strong>Note:</strong> While useful, this metaphor has limitations. Unlike computers, brains are parallel processors, 
+                        learning changes the "hardware," and consciousness remains unexplained by pure computation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Attention -->
+    <section id="attention" class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex items-center mb-8">
+                <div class="bg-academic-500 w-2 h-10 mr-4"></div>
+                <h2 class="text-3xl font-serif font-bold text-academic-900">4. Attention & Perception</h2>
+            </div>
+
+            <!-- Introduction -->
+            <div class="bg-gradient-to-r from-academic-50 to-blue-50 p-6 rounded-xl shadow-sm mb-8 border border-academic-200">
+                <h3 class="text-xl font-bold mb-3 text-academic-900"><i class="fas fa-eye mr-2"></i>What is Attention?</h3>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    <strong>Attention</strong> is the cognitive process of selectively concentrating on certain aspects of the environment while ignoring others. 
+                    It is a limited cognitive resource that determines which information receives further processing and enters conscious awareness.
+                </p>
+                <blockquote class="italic text-gray-600 border-l-4 border-academic-500 pl-4 py-2 bg-white rounded-r">
+                    "Everyone knows what attention is. It is the taking possession by the mind, in clear and vivid form, of one out of what seem several simultaneously possible objects or trains of thought."
+                    <footer class="text-sm font-bold not-italic mt-2">— William James (1890)</footer>
+                </blockquote>
+            </div>
+            
+            <!-- Kinds of Attention -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-academic-900">Types of Attention</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    
+                    <!-- Selective Attention -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-blue-500">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-3">🎯</div>
+                            <h4 class="text-xl font-bold text-blue-900">1. Selective Attention</h4>
+                        </div>
+                        <p class="text-gray-700 mb-3">
+                            The ability to focus on one particular stimulus while filtering out irrelevant distractions from the environment.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm font-bold text-blue-900 mb-2">Real-World Examples:</p>
+                            <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
+                                <li>Studying in a noisy coffee shop</li>
+                                <li><strong>Cocktail Party Effect:</strong> Hearing your name across a crowded room</li>
+                                <li>Reading a book while music plays</li>
+                            </ul>
+                        </div>
+                        <div class="bg-yellow-50 border-l-4 border-yellow-500 p-3 text-sm">
+                            <p class="font-bold text-yellow-900">Key Phenomenon: Inattentional Blindness</p>
+                            <p class="text-gray-700">Failing to notice unexpected stimuli when attention is focused elsewhere (e.g., Invisible Gorilla experiment)</p>
+                        </div>
+                    </div>
+
+                    <!-- Divided Attention -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-green-500">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-3">🔀</div>
+                            <h4 class="text-xl font-bold text-green-900">2. Divided Attention</h4>
+                        </div>
+                        <p class="text-gray-700 mb-3">
+                            The capacity to simultaneously process multiple tasks or stimuli. Performance typically suffers when resources are divided.
+                        </p>
+                        <div class="bg-green-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm font-bold text-green-900 mb-2">Examples & Limitations:</p>
+                            <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
+                                <li>Driving while talking on the phone</li>
+                                <li>Taking notes while listening to a lecture</li>
+                                <li><strong>Dual-Task Interference:</strong> Performance drops when cognitive demands exceed capacity</li>
+                            </ul>
+                        </div>
+                        <div class="bg-red-50 border-l-4 border-red-500 p-3 text-sm">
+                            <p class="font-bold text-red-900">⚠️ Important:</p>
+                            <p class="text-gray-700">Multitasking is often an illusion—we rapidly switch between tasks rather than truly processing them simultaneously</p>
+                        </div>
+                    </div>
+
+                    <!-- Sustained Attention -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-purple-500">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-3">⏱️</div>
+                            <h4 class="text-xl font-bold text-purple-900">3. Sustained Attention (Vigilance)</h4>
+                        </div>
+                        <p class="text-gray-700 mb-3">
+                            The ability to maintain focus and alertness over extended periods of time, especially during monotonous tasks.
+                        </p>
+                        <div class="bg-purple-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm font-bold text-purple-900 mb-2">Examples:</p>
+                            <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
+                                <li>Air traffic controller monitoring screens</li>
+                                <li>Security guard watching surveillance cameras</li>
+                                <li>Proofreading long documents</li>
+                            </ul>
+                        </div>
+                        <div class="bg-indigo-50 p-3 rounded text-sm">
+                            <p class="font-bold text-indigo-900 mb-1">Neural Basis:</p>
+                            <p class="text-gray-700">Controlled by the <strong>Reticular Activating System (RAS)</strong> in the brainstem, which regulates arousal and wakefulness</p>
+                        </div>
+                    </div>
+
+                    <!-- Executive Attention -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-red-500">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-3">🧠</div>
+                            <h4 class="text-xl font-bold text-red-900">4. Executive Attention</h4>
+                        </div>
+                        <p class="text-gray-700 mb-3">
+                            Top-down control of attention for planning, decision-making, error detection, and resolving conflicts between competing responses.
+                        </p>
+                        <div class="bg-red-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm font-bold text-red-900 mb-2">Key Functions:</p>
+                            <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
+                                <li>Inhibiting automatic responses (Stroop task)</li>
+                                <li>Task switching and cognitive flexibility</li>
+                                <li>Monitoring for errors and conflicts</li>
+                                <li>Dealing with novel or difficult situations</li>
+                            </ul>
+                        </div>
+                        <div class="bg-orange-50 p-3 rounded text-sm">
+                            <p class="font-bold text-orange-900 mb-1">Brain Region:</p>
+                            <p class="text-gray-700"><strong>Prefrontal Cortex</strong> (especially anterior cingulate cortex) orchestrates executive attention</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Theories of Selective Attention -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-academic-900">Theories of Selective Attention (Filter Models)</h3>
+                <p class="mb-6 text-gray-700">
+                    How do we select relevant information from the overwhelming sensory input we receive? These classic theories, tested using 
+                    <strong>Dichotic Listening Tasks</strong> (different messages to each ear), propose different mechanisms.
+                </p>
+            
+            <div class="bg-white rounded-lg shadow-xl overflow-hidden border border-gray-200">
+                <div class="flex flex-wrap bg-gray-100 border-b border-gray-200">
+                    <button onclick="openTab('broadbent')" class="tab-btn flex-1 py-4 px-6 text-sm font-bold text-academic-700 bg-white border-b-2 border-academic-700 focus:outline-none">Broadbent (Early)</button>
+                    <button onclick="openTab('treisman')" class="tab-btn flex-1 py-4 px-6 text-sm font-bold text-gray-500 hover:text-academic-700 focus:outline-none">Treisman (Attenuation)</button>
+                    <button onclick="openTab('deutsch')" class="tab-btn flex-1 py-4 px-6 text-sm font-bold text-gray-500 hover:text-academic-700 focus:outline-none">Deutsch (Late)</button>
+                    <button onclick="openTab('kahneman')" class="tab-btn flex-1 py-4 px-6 text-sm font-bold text-gray-500 hover:text-academic-700 focus:outline-none">Kahneman (Capacity)</button>
+                </div>
+
+                <div class="p-8 bg-white min-h-[300px]">
+                    
+                    <!-- Broadbent -->
+                    <div id="broadbent" class="tab-content">
+                        <h4 class="text-xl font-bold text-academic-900 mb-2">Broadbent’s Filter Model (1958)</h4>
+                        <p class="mb-4">The "Bottleneck" Theory. Attention acts as a strict on/off switch based on <strong>physical characteristics</strong> (pitch, loudness).</p>
+                        
+                        <!-- Visual Logic -->
+                        <div class="flex items-center justify-center space-x-2 my-6 text-xs md:text-sm font-bold">
+                            <div class="bg-gray-200 p-2 rounded">Inputs (A,B,C)</div>
+                            <span>→</span>
+                            <div class="bg-blue-100 p-2 rounded">Sensory Buffer</div>
+                            <span>→</span>
+                            <div class="bg-red-500 text-white p-2 rounded shadow-lg transform scale-110">FILTER</div>
+                            <span>→</span>
+                            <div class="bg-green-100 p-2 rounded">Meaning (Only A)</div>
+                        </div>
+
+                        <div class="bg-red-50 text-red-800 p-4 rounded text-sm">
+                            <strong>Criticism:</strong> Cannot explain the <em>Cocktail Party Effect</em> (hearing your name across a room). If the filter blocks unselected info, you shouldn't hear it.
+                        </div>
+                    </div>
+
+                    <!-- Treisman -->
+                    <div id="treisman" class="tab-content hidden">
+                        <h4 class="text-xl font-bold text-academic-900 mb-2">Treisman’s Attenuation Model (1964)</h4>
+                        <p class="mb-4">The filter is a "Volume Knob," not a switch. Unattended info is <strong>attenuated</strong> (weakened) but not lost.</p>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 my-6">
+                            <div class="bg-blue-50 p-4 rounded">
+                                <strong>The Attenuator:</strong> Analyzes physical properties. Weakens the unattended signal.
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded">
+                                <strong>Dictionary Unit:</strong> Words have thresholds. 
+                                <ul class="list-disc pl-4 mt-2 text-sm">
+                                    <li>"Your Name" / "Fire!" = <strong>Low Threshold</strong> (Easy to activate).</li>
+                                    <li>"Rutabaga" = <strong>High Threshold</strong> (Hard to activate).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Deutsch -->
+                    <div id="deutsch" class="tab-content hidden">
+                        <h4 class="text-xl font-bold text-academic-900 mb-2">Deutsch & Deutsch Late Selection (1963)</h4>
+                        <p class="mb-4">There is no filter at the input stage. <strong>ALL</strong> information is processed for meaning.</p>
+                        <p>The selection happens at the response stage. We understand everything, but only choose to act on one thing.</p>
+                        <div class="bg-yellow-50 text-yellow-800 p-4 rounded text-sm mt-4">
+                            <strong>Criticism:</strong> Cognitively wasteful. Why process the meaning of background noise if we don't need it?
+                        </div>
+                    </div>
+
+                    <!-- Kahneman -->
+                    <div id="kahneman" class="tab-content hidden">
+                        <h4 class="text-xl font-bold text-academic-900 mb-2">Kahneman’s Capacity Model (1973)</h4>
+                        <p class="mb-4">Attention is a <strong>Pool of Resources</strong> (Mental Energy), not a structural bottleneck.</p>
+                        <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                            <li>We can multitask if Total Demand < Total Capacity.</li>
+                            <li><strong>Arousal:</strong> Capacity increases with alertness (up to a point).</li>
+                            <li><strong>Allocation Policy:</strong> We consciously decide where to spend energy.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+            <!-- Neuroscience of Attention -->
+            <div class="bg-white p-8 rounded-xl shadow-lg mb-12 border-t-4 border-red-700">
+                <div class="flex items-center mb-6">
+                    <i class="fas fa-brain text-3xl text-red-700 mr-4"></i>
+                    <h3 class="text-2xl font-bold text-academic-900">Neuroscience of Attention</h3>
+                </div>
+
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    Attention is not controlled by a single brain region but by <strong>distributed networks</strong> working together. 
+                    Different types of attention recruit different neural circuits.
+                </p>
+
+                <!-- Attention Networks -->
+                <div class="grid md:grid-cols-3 gap-6 mb-6">
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-5 rounded-lg shadow-md border-2 border-blue-300">
+                        <h5 class="font-bold text-blue-900 mb-3 text-lg">🎯 Alerting Network</h5>
+                        <p class="text-sm text-gray-700 mb-3"><strong>Function:</strong> Achieving and maintaining alert state</p>
+                        <div class="bg-white p-3 rounded text-sm">
+                            <p class="font-bold text-blue-800 mb-2">Brain Regions:</p>
+                            <ul class="text-gray-700 list-disc pl-4 space-y-1">
+                                <li>Locus coeruleus (norepinephrine)</li>
+                                <li>Right frontal cortex</li>
+                                <li>Parietal cortex</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-green-50 to-green-100 p-5 rounded-lg shadow-md border-2 border-green-300">
+                        <h5 class="font-bold text-green-900 mb-3 text-lg">🔍 Orienting Network</h5>
+                        <p class="text-sm text-gray-700 mb-3"><strong>Function:</strong> Selecting and shifting attention to sensory inputs</p>
+                        <div class="bg-white p-3 rounded text-sm">
+                            <p class="font-bold text-green-800 mb-2">Brain Regions:</p>
+                            <ul class="text-gray-700 list-disc pl-4 space-y-1">
+                                <li>Superior parietal lobe</li>
+                                <li>Temporal-parietal junction</li>
+                                <li>Frontal eye fields</li>
+                                <li>Superior colliculus</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-5 rounded-lg shadow-md border-2 border-purple-300">
+                        <h5 class="font-bold text-purple-900 mb-3 text-lg">🧠 Executive Network</h5>
+                        <p class="text-sm text-gray-700 mb-3"><strong>Function:</strong> Conflict resolution, error monitoring, planning</p>
+                        <div class="bg-white p-3 rounded text-sm">
+                            <p class="font-bold text-purple-800 mb-2">Brain Regions:</p>
+                            <ul class="text-gray-700 list-disc pl-4 space-y-1">
+                                <li>Anterior cingulate cortex (ACC)</li>
+                                <li>Lateral prefrontal cortex</li>
+                                <li>Basal ganglia</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Brain Structures -->
+                <div class="bg-gradient-to-r from-red-50 to-orange-50 p-6 rounded-lg mb-6">
+                    <h4 class="font-bold text-xl mb-4 text-red-900">Key Brain Structures in Attention</h4>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-500">
+                            <h5 class="font-bold text-red-900 mb-2">Prefrontal Cortex (PFC)</h5>
+                            <p class="text-sm text-gray-700"><strong>Role:</strong> Top-down control, working memory, sustained attention, goal-directed behavior</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-blue-500">
+                            <h5 class="font-bold text-blue-900 mb-2">Parietal Lobe</h5>
+                            <p class="text-sm text-gray-700"><strong>Role:</strong> Spatial attention, shifting attention, sensory integration (where to look)</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-green-500">
+                            <h5 class="font-bold text-green-900 mb-2">Anterior Cingulate Cortex (ACC)</h5>
+                            <p class="text-sm text-gray-700"><strong>Role:</strong> Conflict detection, error monitoring, allocating attention to effortful tasks</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-purple-500">
+                            <h5 class="font-bold text-purple-900 mb-2">Reticular Activating System (RAS)</h5>
+                            <p class="text-sm text-gray-700"><strong>Role:</strong> Arousal, wakefulness, sustained attention, filtering incoming stimuli</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-yellow-500">
+                            <h5 class="font-bold text-yellow-900 mb-2">Thalamus</h5>
+                            <p class="text-sm text-gray-700"><strong>Role:</strong> Sensory relay station, regulates information flow to cortex</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-indigo-500">
+                            <h5 class="font-bold text-indigo-900 mb-2">Superior Colliculus</h5>
+                            <p class="text-sm text-gray-700"><strong>Role:</strong> Rapid, automatic orienting of visual attention (eye movements)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Neurotransmitters -->
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg">
+                    <h4 class="font-bold text-lg mb-3 text-blue-900">🧪 Neurotransmitters in Attention</h4>
+                    <div class="grid md:grid-cols-3 gap-4 text-sm">
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <p class="font-bold text-blue-900 mb-2">Norepinephrine</p>
+                            <p class="text-gray-700">Alertness, arousal, vigilance (from locus coeruleus)</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <p class="font-bold text-blue-900 mb-2">Dopamine</p>
+                            <p class="text-gray-700">Sustained attention, reward-driven attention, executive control</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <p class="font-bold text-blue-900 mb-2">Acetylcholine</p>
+                            <p class="text-gray-700">Selective attention, filtering, sensory processing enhancement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. Perception -->
+    <section id="perception" class="py-16 bg-academic-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex items-center mb-8">
+                <div class="bg-academic-500 w-2 h-10 mr-4"></div>
+                <h2 class="text-3xl font-serif font-bold text-academic-900">5. Perception</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-academic-700">Bottom-Up Processing</h3>
+                    <p class="text-sm text-gray-500 mb-2 uppercase tracking-wide">Data-Driven</p>
+                    <p class="text-gray-700">Perception starts with the stimulus. The brain takes raw data (lines, angles, colors) and assembles them.</p>
+                    <div class="mt-4 p-3 bg-gray-100 rounded text-sm italic">
+                        Example: Seeing wings, legs, and hearing a buzz -> Brain concludes "Mosquito."
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-academic-700">Top-Down Processing</h3>
+                    <p class="text-sm text-gray-500 mb-2 uppercase tracking-wide">Concept-Driven</p>
+                    <p class="text-gray-700">Perception is driven by expectations, existing knowledge, and context.</p>
+                    <div class="mt-4 p-3 bg-gray-100 rounded text-sm italic">
+                        Example: Reading "The Cht" -> You see "The Cat" because your brain expects it, even if the 'a' is messy.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="py-20 bg-academic-900 text-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-4">Exam Preparation Quiz</h2>
+                <p class="text-academic-100">Test your understanding of Unit I.</p>
+            </div>
+
+            <div class="bg-white text-gray-800 rounded-xl shadow-2xl p-8">
+                <!-- Question 1 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">1. The "Cocktail Party Effect" is the primary criticism for which theory?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q1" value="treisman" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Treisman's Attenuation Model</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q1" value="broadbent" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Broadbent's Filter Model</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q1" value="deutsch" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Deutsch & Deutsch Late Selection</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">2. "Mental Chronometry" is used to infer mental processes by measuring:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q2" value="blood" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Blood flow (fMRI)</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q2" value="time" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Reaction Time (Speed)</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q2" value="introspect" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Introspective Reports</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">3. Which concept argues that words like your name have a "low threshold" in the Dictionary Unit?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q3" value="early" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Early Selection</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q3" value="attenuation" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Attenuation Theory</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q3" value="resource" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Resource/Capacity Theory</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">4. Who is considered the "Father of Cognitive Psychology" and published the first textbook in 1967?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q4" value="james" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>William James</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q4" value="neisser" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Ulric Neisser</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q4" value="wundt" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Wilhelm Wundt</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">5. The term "Cognitive Psychology" is derived from the Latin word "cognoscere," which means:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q5" value="think" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>To think</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q5" value="know" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>To know</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q5" value="learn" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>To learn</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">6. Wilhelm Wundt established the first psychology laboratory in Leipzig in:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q6" value="1879" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>1879</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q6" value="1890" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>1890</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q6" value="1913" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>1913</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">7. Which psychologist is associated with Functionalism and wrote "Principles of Psychology"?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q7" value="wundt" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Wilhelm Wundt</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q7" value="james" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>William James</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q7" value="skinner" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>B.F. Skinner</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">8. The Forgetting Curve and nonsense syllables are associated with which researcher?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q8" value="ebbinghaus" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Hermann Ebbinghaus</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q8" value="pavlov" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Ivan Pavlov</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q8" value="freud" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Sigmund Freud</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">9. Who published the "Behaviorist Manifesto" in 1913?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q9" value="watson" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>John B. Watson</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q9" value="skinner" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>B.F. Skinner</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q9" value="thorndike" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Edward Thorndike</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">10. September 11, 1956 is considered the "birthday" of cognitive science due to:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q10" value="symposium" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>MIT Symposium on Information Theory</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q10" value="textbook" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Publication of first cognitive psychology textbook</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q10" value="computer" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Invention of the first computer</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 11 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">11. Chomsky's critique of Skinner's "Verbal Behavior" argued that:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q11" value="innate" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Language acquisition requires innate structures (LAD)</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q11" value="reinforcement" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Reinforcement is sufficient for language learning</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q11" value="impossible" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Language learning is impossible</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 12 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">12. Cognitive science integrates how many major disciplines?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q12" value="four" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Four</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q12" value="six" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Six</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q12" value="eight" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Eight</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 13 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">13. Which brain imaging technique has excellent temporal resolution (milliseconds)?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q13" value="fmri" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>fMRI</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q13" value="eeg" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>EEG</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q13" value="pet" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>PET</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 14 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">14. The Prefrontal Cortex is primarily responsible for:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q14" value="executive" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Executive control and working memory</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q14" value="visual" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Visual processing</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q14" value="motor" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Motor control</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 15 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">15. Which type of attention involves maintaining focus over prolonged periods?</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q15" value="selective" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Selective Attention</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q15" value="sustained" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Sustained Attention (Vigilance)</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q15" value="divided" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Divided Attention</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 16 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">16. The Reticular Activating System (RAS) is primarily involved in:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q16" value="arousal" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Arousal and wakefulness</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q16" value="memory" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Memory formation</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q16" value="language" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Language processing</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 17 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">17. Dichotic Listening Tasks were used to study:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q17" value="selective" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Selective Attention</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q17" value="memory" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Working Memory</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q17" value="perception" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Visual Perception</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 18 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">18. The "Invisible Gorilla" experiment demonstrates:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q18" value="inattentional" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Inattentional Blindness</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q18" value="color" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Color Blindness</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q18" value="change" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Change Blindness</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 19 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">19. According to Kahneman's model, attention is best described as:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q19" value="resources" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>A pool of limited resources</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q19" value="filter" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>An early filter</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q19" value="spotlight" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>A spotlight beam</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 20 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">20. The computer metaphor in cognitive psychology compares the mind to:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q20" value="processor" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>An information processing system</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q20" value="network" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>A telephone network</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q20" value="library" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>A library filing system</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 21 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">21. Top-down processing in perception is also called:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q21" value="concept" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Concept-driven processing</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q21" value="data" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Data-driven processing</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q21" value="stimulus" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Stimulus-driven processing</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 22 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">22. The hippocampus is primarily involved in:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q22" value="memory" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Long-term memory formation</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q22" value="emotion" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Emotional processing</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q22" value="attention" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Attention control</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 23 -->
+                <div class="mb-8 border-b border-gray-200 pb-6">
+                    <p class="font-bold text-lg mb-4">23. "Dual-task interference" occurs when:</p>
+                    <div class="space-y-2 text-sm">
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q23" value="divided" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Performance decreases when performing two tasks simultaneously</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q23" value="improved" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Performance improves with practice</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-3 rounded hover:bg-gray-100 cursor-pointer transition">
+                            <input type="radio" name="q23" value="unaffected" class="form-radio text-academic-500 focus:ring-academic-500">
+                            <span>Performance remains unaffected</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button onclick="checkQuiz()" class="w-full bg-academic-700 hover:bg-academic-900 text-white font-bold py-4 rounded transition duration-300">Check Answers</button>
+
+                <div id="quiz-result" class="mt-6 hidden p-4 rounded text-center font-bold text-xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 text-center border-t border-gray-800">
+        <p class="mb-2">Unit I: Introduction to Cognitive Psychology</p>
+        <p class="text-sm">Study Guide & Lecture Notes</p>
+    </footer>
+
+    <script>
+        // Tab Functionality
+        function openTab(tabName) {
+            const contents = document.getElementsByClassName("tab-content");
+            const buttons = document.getElementsByClassName("tab-btn");
+            
+            // Hide all content
+            for (let i = 0; i < contents.length; i++) {
+                contents[i].classList.add("hidden");
+            }
+            
+            // Reset buttons
+            for (let i = 0; i < buttons.length; i++) {
+                buttons[i].classList.remove("text-academic-700", "border-b-2", "border-academic-700", "bg-white");
+                buttons[i].classList.add("text-gray-500");
+            }
+
+            // Show specific tab
+            document.getElementById(tabName).classList.remove("hidden");
+            
+            // Highlight button (Need to find the specific button triggered, simpler to just loop for match in real app, but here simplistic approach works)
+            // Re-finding button logic for simplicity in this script:
+            event.currentTarget.classList.remove("text-gray-500");
+            event.currentTarget.classList.add("text-academic-700", "border-b-2", "border-academic-700", "bg-white");
+        }
+
+        // Quiz Logic
+        function checkQuiz() {
+            let score = 0;
+            const answers = { 
+                q1: "broadbent", q2: "time", q3: "attenuation", q4: "neisser", q5: "know",
+                q6: "1879", q7: "james", q8: "ebbinghaus", q9: "watson", q10: "symposium",
+                q11: "innate", q12: "six", q13: "eeg", q14: "executive", q15: "sustained",
+                q16: "arousal", q17: "selective", q18: "inattentional", q19: "resources", q20: "processor",
+                q21: "concept", q22: "memory", q23: "divided"
+            };
+            
+            // Check all 23 questions
+            for(let i = 1; i <= 23; i++) {
+                const question = document.querySelector(`input[name="q${i}"]:checked`);
+                if(question && question.value === answers[`q${i}`]) score++;
+            }
+
+            const resultDiv = document.getElementById("quiz-result");
+            resultDiv.classList.remove("hidden");
+
+            const percentage = Math.round((score / 23) * 100);
+
+            if(score >= 20) {
+                resultDiv.className = "mt-6 p-4 rounded bg-green-100 text-green-900 border border-green-300";
+                resultDiv.innerHTML = `Excellent! Score: ${score}/23 (${percentage}%) <br><span class="text-sm font-normal">You are well-prepared for the exam!</span>`;
+            } else if(score >= 15) {
+                resultDiv.className = "mt-6 p-4 rounded bg-blue-100 text-blue-900 border border-blue-300";
+                resultDiv.innerHTML = `Good! Score: ${score}/23 (${percentage}%) <br><span class="text-sm font-normal">Review missed topics and you'll be ready.</span>`;
+            } else if(score >= 10) {
+                resultDiv.className = "mt-6 p-4 rounded bg-yellow-100 text-yellow-900 border border-yellow-300";
+                resultDiv.innerHTML = `Fair Score: ${score}/23 (${percentage}%) <br><span class="text-sm font-normal">Review the content sections carefully before the exam.</span>`;
+            } else {
+                resultDiv.className = "mt-6 p-4 rounded bg-red-100 text-red-900 border border-red-300";
+                resultDiv.innerHTML = `Score: ${score}/23 (${percentage}%) <br><span class="text-sm font-normal">More study needed. Review all sections thoroughly.</span>`;
+            }
+        }
+    </script>
+</body>
+</html>
